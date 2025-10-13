@@ -1,0 +1,1 @@
+name: commitlint\non:\n  pull\_request:\n    types: \[opened, synchronize, edited, reopened]\njobs:\n  lint-commits:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: wagoid/commitlint-github-action@v6\n        with:\n          configFile: commitlint.config.cjs
